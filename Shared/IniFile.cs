@@ -1,7 +1,7 @@
 ﻿using IniParser;
 using IniParser.Model;
 
-namespace ServerEmus.Shared;
+namespace ServerEmus;
 
 /// <summary>
 /// Interacting with the .ini files.

@@ -3,7 +3,7 @@ using Serilog.Core;
 using Serilog.Events;
 using System.Globalization;
 
-namespace ServerEmus.Shared;
+namespace ServerEmus;
 
 /// <summary>
 /// Logger to make logging easy.
